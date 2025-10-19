@@ -1,0 +1,35 @@
+[
+  {
+    "post_id": 3,
+    "tags": [
+      "成长"
+    ],
+    "processed": true
+  },
+  {
+    "post_id": 4,
+    "tags": [
+      "人生",
+      "生活",
+      "思考"
+    ],
+    "processed": true
+  },
+  {
+    "post_id": 5,
+    "tags": [
+      "生活",
+      "成长"
+    ],
+    "processed": true
+  },
+  {
+    "post_id": 6,
+    "tags": [
+      "情感",
+      "人生",
+      "成长"
+    ],
+    "processed": true
+  }
+]
